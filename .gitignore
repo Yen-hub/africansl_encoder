@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / local credentials
+.env
+.env.*
+.kaggle/
+huggingface_token.txt
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large optional downloads (regenerate with scripts; keep label sidecars in data/cache/)
+# Uncomment if you do not want to commit full dataglove zip:
+# data/cache/asl_dataglove/*.zip
+
+# Media under raw/ (manifests are remote-first; local downloads stay optional)
+data/raw/**/*.mp4
+data/raw/**/*.mov
+data/raw/**/*.mkv
+data/raw/**/*.jpg
+data/raw/**/*.jpeg
+data/raw/**/*.png
+data/raw/**/*.npy
+data/raw/**/*.json
+!data/raw/**/_SOURCE.txt

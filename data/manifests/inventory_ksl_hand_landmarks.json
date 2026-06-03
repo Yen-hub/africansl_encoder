@@ -1,0 +1,6563 @@
+{
+  "metadata": {
+    "slug": "joanwachuka/ksl-hand-landmarks",
+    "created_at": "2026-06-01T21:34:33.644439+00:00",
+    "pages_fetched": 9,
+    "num_npy": 1636,
+    "path_prefixes": {
+      "data_split/data_split/train": 572,
+      "dataset3/dataset2/isr": 209,
+      "dataset3/dataset2/myr": 209,
+      "dataset3/dataset2/fatherr": 200,
+      "dataset3/dataset2/hellor": 200,
+      "data_split/data_split/test": 124,
+      "data_split/data_split/val": 122
+    }
+  },
+  "landmarks": [
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_10.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_105.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_108.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_11.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_12.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_125.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_139.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_144.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_148.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_154.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_156.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_159.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_168.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_17.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_173.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_177.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_18.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_187.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_19.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_190.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_2.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_21.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_26.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_46.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_50.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_59.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_72.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_83.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_89.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/father/fatherr_96.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_103.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_108.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_11.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_114.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_117.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_122.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_126.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_127.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_137.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_146.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_147.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_154.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_170.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_173.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_178.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_179.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_180.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_185.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_187.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_193.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_198.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_204.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_37.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_43.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_48.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_51.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_61.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_69.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_79.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/hello/hellorr_91.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_10.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_100.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_106.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_108.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_112.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_129.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_134.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_142.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_143.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_144.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_154.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_157.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_166.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_167.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_171.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_19.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_193.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_200.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_207.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_208.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_22.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_27.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_3.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_4.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_42.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_45.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_54.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_61.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_62.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_66.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_73.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/test/is/isr_97.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_104.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_106.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_11.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_115.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_118.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_121.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_134.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_146.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_155.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_157.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_163.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_165.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_167.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_173.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_175.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_197.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_199.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_2.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_201.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_202.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_25.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_31.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_34.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_35.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_40.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_51.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_54.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_69.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_70.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_78.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/test/my/myr_99.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_0.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_100.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_101.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_102.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_103.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_104.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_106.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_107.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_109.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_110.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_111.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_112.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_116.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_117.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_118.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_119.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_120.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_121.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_122.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_123.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_124.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_126.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_129.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_13.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_130.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_131.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_132.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_133.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_135.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_136.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_137.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_138.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_14.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_140.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_142.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_143.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_145.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_146.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_147.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_15.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_150.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_151.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_152.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_153.npy",
+      "file_size_bytes": 16256
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_158.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_16.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_160.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_161.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_163.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_166.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_167.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_169.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_170.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_171.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_174.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_175.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_176.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_178.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_179.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_180.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_181.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_182.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_183.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_184.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_185.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_186.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_188.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_189.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_191.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_192.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_193.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_194.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_196.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_197.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_199.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_20.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_200.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_201.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_202.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_203.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_204.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_205.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_206.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_207.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_209.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_22.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_23.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_24.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_25.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_27.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_28.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_29.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_3.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_30.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_33.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_34.npy",
+      "file_size_bytes": 20288
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_38.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_39.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_4.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_40.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_41.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_42.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_43.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_44.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_45.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_47.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_49.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_51.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_52.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_53.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_6.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_60.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_61.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_62.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_63.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_64.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_67.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_68.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_69.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_7.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_70.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_71.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_73.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_76.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_77.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_78.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_8.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_80.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_81.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_82.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_86.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_88.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_9.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_90.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_92.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_94.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_97.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_98.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/father/fatherr_99.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_0.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_1.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_10.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_100.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_101.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_102.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_104.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_105.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_107.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_110.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_111.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_113.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_118.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_119.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_120.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_121.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_123.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_124.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_125.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_128.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_129.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_13.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_130.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_131.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_132.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_133.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_134.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_135.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_136.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_138.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_139.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_14.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_140.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_141.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_142.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_144.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_145.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_148.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_149.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_15.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_152.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_155.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_156.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_157.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_158.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_16.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_160.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_161.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_162.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_163.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_164.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_166.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_167.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_171.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_172.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_174.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_175.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_177.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_18.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_182.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_183.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_186.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_188.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_189.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_19.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_190.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_191.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_192.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_194.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_196.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_199.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_2.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_20.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_200.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_201.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_202.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_206.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_207.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_208.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_209.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_21.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_22.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_23.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_24.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_25.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_27.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_28.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_29.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_3.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_30.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_32.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_36.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_38.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_4.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_41.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_44.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_45.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_46.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_47.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_54.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_55.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_56.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_57.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_58.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_6.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_60.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_64.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_65.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_67.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_68.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_7.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_70.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_71.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_72.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_73.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_74.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_76.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_77.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_78.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_8.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_80.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_81.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_82.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_83.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_84.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_85.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_86.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_87.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_88.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_89.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_9.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_90.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_92.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_93.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_94.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_95.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_96.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_97.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_98.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/hello/hellorr_99.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_101.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_102.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_103.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_104.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_105.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_107.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_109.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_111.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_113.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_114.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_116.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_117.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_118.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_119.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_12.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_120.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_121.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_122.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_124.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_125.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_126.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_13.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_130.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_131.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_132.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_133.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_135.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_136.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_137.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_138.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_139.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_14.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_140.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_141.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_145.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_147.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_149.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_15.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_150.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_151.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_152.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_153.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_155.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_158.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_159.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_16.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_160.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_161.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_163.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_164.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_165.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_168.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_169.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_17.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_172.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_174.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_175.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_176.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_177.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_178.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_179.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_184.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_185.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_186.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_187.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_188.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_190.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_191.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_192.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_194.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_196.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_197.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_199.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_2.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_20.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_201.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_202.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_203.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_204.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_205.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_206.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_209.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_23.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_24.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_25.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_26.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_28.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_29.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_30.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_31.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_32.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_33.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_35.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_36.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_37.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_38.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_39.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_40.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_41.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_43.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_44.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_46.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_48.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_49.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_5.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_50.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_51.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_52.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_53.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_55.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_56.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_58.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_59.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_6.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_63.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_65.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_68.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_69.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_7.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_70.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_71.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_72.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_74.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_75.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_76.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_77.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_79.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_8.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_80.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_81.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_82.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_83.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_86.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_87.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_88.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_89.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_9.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_90.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_91.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_92.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_93.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_94.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_95.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_98.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/is/isr_99.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_1.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_10.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_100.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_101.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_102.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_103.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_105.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_107.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_109.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_110.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_111.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_112.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_113.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_114.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_116.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_119.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_12.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_120.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_122.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_124.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_125.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_127.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_129.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_130.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_131.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_132.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_133.npy",
+      "file_size_bytes": 19280
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_135.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_136.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_137.npy",
+      "file_size_bytes": 18272
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_139.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_14.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_140.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_141.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_142.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_143.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_144.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_145.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_147.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_148.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_149.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_15.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_150.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_151.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_152.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_153.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_158.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_16.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_160.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_161.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_162.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_164.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_168.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_169.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_17.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_170.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_171.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_174.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_176.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_177.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_178.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_179.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_18.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_180.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_181.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_182.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_183.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_184.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_185.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_186.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_187.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_188.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_189.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_19.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_190.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_191.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_193.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_194.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_196.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_198.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_20.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_203.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_204.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_205.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_207.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_208.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_209.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_21.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_22.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_23.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_24.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_27.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_28.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_29.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_3.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_33.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_36.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_37.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_38.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_39.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_4.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_41.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_42.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_43.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_44.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_45.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_46.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_47.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_48.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_49.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_5.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_50.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_52.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_55.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_57.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_59.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_6.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_60.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_61.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_62.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_63.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_66.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_67.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_68.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_7.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_73.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_74.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_75.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_77.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_8.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_80.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_81.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_82.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_83.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_84.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_86.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_88.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_9.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_90.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_91.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_92.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_93.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_94.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_95.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_96.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/train/my/myr_98.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_113.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_114.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_115.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_127.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_134.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_141.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_149.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_155.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_162.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_164.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_165.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_172.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_195.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_198.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_208.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_37.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_48.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_54.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_56.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_58.npy",
+      "file_size_bytes": 20288
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_65.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_66.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_74.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_79.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_84.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_85.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_87.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_91.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_93.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/father/fatherr_95.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_106.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_109.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_112.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_115.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_116.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_143.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_150.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_151.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_153.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_159.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_165.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_168.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_169.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_17.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_176.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_181.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_184.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_195.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_197.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_203.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_205.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_26.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_49.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_5.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_52.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_53.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_59.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_62.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_63.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/val/hello/hellorr_75.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_1.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_11.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_110.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_115.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_123.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_127.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_146.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_148.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_156.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_162.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_170.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_173.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_18.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_180.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_181.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_182.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_183.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_189.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_195.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_198.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_21.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_34.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_47.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_57.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_60.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_64.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_67.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_78.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_84.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_85.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/is/isr_96.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_108.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_117.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_123.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_126.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_13.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_138.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_154.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_156.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_159.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_166.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_172.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_192.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_195.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_200.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_206.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_26.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_30.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_32.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_53.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_56.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_58.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_64.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_65.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_71.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_72.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_76.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_79.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_85.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_87.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_89.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "data_split/data_split/val/my/myr_97.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_0.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_10.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_100.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_101.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_102.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_103.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_104.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_105.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_106.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_107.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_108.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_109.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_11.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_110.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_111.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_112.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_113.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_114.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_115.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_116.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_117.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_118.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_119.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_12.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_120.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_121.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_122.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_123.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_124.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_125.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_126.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_127.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_129.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_13.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_130.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_131.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_132.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_133.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_134.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_135.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_136.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_137.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_138.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_139.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_14.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_140.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_141.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_142.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_143.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_144.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_145.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_146.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_147.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_148.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_149.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_15.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_150.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_151.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_152.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_153.npy",
+      "file_size_bytes": 16256
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_154.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_155.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_156.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_158.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_159.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_16.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_160.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_161.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_162.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_163.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_164.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_165.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_166.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_167.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_168.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_169.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_17.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_170.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_171.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_172.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_173.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_174.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_175.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_176.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_177.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_178.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_179.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_18.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_180.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_181.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_182.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_183.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_184.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_185.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_186.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_187.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_188.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_189.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_19.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_190.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_191.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_192.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_193.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_194.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_195.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_196.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_197.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_198.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_199.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_2.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_20.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_200.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_201.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_202.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_203.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_204.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_205.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_206.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_207.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_208.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_209.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_21.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_22.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_23.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_24.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_25.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_26.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_27.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_28.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_29.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_3.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_30.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_33.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_34.npy",
+      "file_size_bytes": 20288
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_37.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_38.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_39.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_4.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_40.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_41.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_42.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_43.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_44.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_45.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_46.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_47.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_48.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_49.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_50.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_51.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_52.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_53.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_54.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_56.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_58.npy",
+      "file_size_bytes": 20288
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_59.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_6.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_60.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_61.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_62.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_63.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_64.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_65.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_66.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_67.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_68.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_69.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_7.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_70.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_71.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_72.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_73.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_74.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_76.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_77.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_78.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_79.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_8.npy",
+      "file_size_bytes": 34400
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_80.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_81.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_82.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_83.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_84.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_85.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_86.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_87.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_88.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_89.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_9.npy",
+      "file_size_bytes": 35408
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_90.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_91.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_92.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_93.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_94.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_95.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_96.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_97.npy",
+      "file_size_bytes": 31376
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_98.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/fatherr/fatherr_99.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_0.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_1.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_10.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_100.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_101.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_102.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_103.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_104.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_105.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_106.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_107.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_108.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_109.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_11.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_110.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_111.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_112.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_113.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_114.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_115.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_116.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_117.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_118.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_119.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_120.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_121.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_122.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_123.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_124.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_125.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_126.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_127.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_128.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_129.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_13.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_130.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_131.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_132.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_133.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_134.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_135.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_136.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_137.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_138.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_139.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_14.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_140.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_141.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_142.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_143.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_144.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_145.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_146.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_147.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_148.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_149.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_15.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_150.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_151.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_152.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_153.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_154.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_155.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_156.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_157.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_158.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_159.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_16.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_160.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_161.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_162.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_163.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_164.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_165.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_166.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_167.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_168.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_169.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_17.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_170.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_171.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_172.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_173.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_174.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_175.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_176.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_177.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_178.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_179.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_18.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_180.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_181.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_182.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_183.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_184.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_185.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_186.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_187.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_188.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_189.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_19.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_190.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_191.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_192.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_193.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_194.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_195.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_196.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_197.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_198.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_199.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_2.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_20.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_200.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_201.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_202.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_203.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_204.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_205.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_206.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_207.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_208.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_209.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_21.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_22.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_23.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_24.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_25.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_26.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_27.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_28.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_29.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_3.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_30.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_32.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_36.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_37.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_38.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_4.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_41.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_43.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_44.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_45.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_46.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_47.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_48.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_49.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_5.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_51.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_52.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_53.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_54.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_55.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_56.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_57.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_58.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_59.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_6.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_60.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_61.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_62.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_63.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_64.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_65.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_67.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_68.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_69.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_7.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_70.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_71.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_72.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_73.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_74.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_75.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_76.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_77.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_78.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_79.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_8.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_80.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_81.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_82.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_83.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_84.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_85.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_86.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_87.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_88.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_89.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_9.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_90.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_91.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_92.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_93.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_94.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_95.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_96.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_97.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_98.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/hellor/hellorr_99.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_1.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_10.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_100.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_101.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_102.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_103.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_104.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_105.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_106.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_107.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_108.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_109.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_11.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_110.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_111.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_112.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_113.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_114.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_115.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_116.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_117.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_118.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_119.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_12.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_120.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_121.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_122.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_123.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_124.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_125.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_126.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_127.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_129.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_13.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_130.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_131.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_132.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_133.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_134.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_135.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_136.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_137.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_138.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_139.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_14.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_140.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_141.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_142.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_143.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_144.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_145.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_146.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_147.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_148.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_149.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_15.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_150.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_151.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_152.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_153.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_154.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_155.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_156.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_157.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_158.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_159.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_16.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_160.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_161.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_162.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_163.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_164.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_165.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_166.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_167.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_168.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_169.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_17.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_170.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_171.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_172.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_173.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_174.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_175.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_176.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_177.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_178.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_179.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_18.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_180.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_181.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_182.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_183.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_184.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_185.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_186.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_187.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_188.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_189.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_19.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_190.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_191.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_192.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_193.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_194.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_195.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_196.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_197.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_198.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_199.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_2.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_20.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_200.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_201.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_202.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_203.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_204.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_205.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_206.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_207.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_208.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_209.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_21.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_22.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_23.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_24.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_25.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_26.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_27.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_28.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_29.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_3.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_30.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_31.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_32.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_33.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_34.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_35.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_36.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_37.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_38.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_39.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_4.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_40.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_41.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_42.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_43.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_44.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_45.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_46.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_47.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_48.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_49.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_5.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_50.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_51.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_52.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_53.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_54.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_55.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_56.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_57.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_58.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_59.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_6.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_60.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_61.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_62.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_63.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_64.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_65.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_66.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_67.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_68.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_69.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_7.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_70.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_71.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_72.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_73.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_74.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_75.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_76.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_77.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_78.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_79.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_8.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_80.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_81.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_82.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_83.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_84.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_85.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_86.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_87.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_88.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_89.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_9.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_90.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_91.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_92.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_93.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_94.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_95.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_96.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_97.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_98.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/isr/isr_99.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_1.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_10.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_100.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_101.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_102.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_103.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_104.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_105.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_106.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_107.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_108.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_109.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_11.npy",
+      "file_size_bytes": 22304
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_110.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_111.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_112.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_113.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_114.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_115.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_116.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_117.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_118.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_119.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_12.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_120.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_121.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_122.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_123.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_124.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_125.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_126.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_127.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_128.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_129.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_13.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_130.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_131.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_132.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_133.npy",
+      "file_size_bytes": 19280
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_134.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_135.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_136.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_137.npy",
+      "file_size_bytes": 18272
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_138.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_139.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_14.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_140.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_141.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_142.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_143.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_144.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_145.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_146.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_147.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_148.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_149.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_15.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_150.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_151.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_152.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_153.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_154.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_155.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_156.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_157.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_158.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_159.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_16.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_160.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_161.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_162.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_163.npy",
+      "file_size_bytes": 41456
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_164.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_165.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_166.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_167.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_168.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_169.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_17.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_170.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_171.npy",
+      "file_size_bytes": 33392
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_172.npy",
+      "file_size_bytes": 32384
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_173.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_174.npy",
+      "file_size_bytes": 39440
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_175.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_176.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_177.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_178.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_179.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_18.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_180.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_181.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_182.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_183.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_184.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_185.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_186.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_187.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_188.npy",
+      "file_size_bytes": 38432
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_189.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_19.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_190.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_191.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_192.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_193.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_194.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_195.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_196.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_197.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_198.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_199.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_2.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_20.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_200.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_201.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_202.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_203.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_204.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_205.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_206.npy",
+      "file_size_bytes": 40448
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_207.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_208.npy",
+      "file_size_bytes": 42464
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_209.npy",
+      "file_size_bytes": 43472
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_21.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_22.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_23.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_24.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_25.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_26.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_27.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_28.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_29.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_3.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_30.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_31.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_32.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_33.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_34.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_35.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_36.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_37.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_38.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_39.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_4.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_40.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_41.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_42.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_43.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_44.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_45.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_46.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_47.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_48.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_49.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_5.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_50.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_51.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_52.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_53.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_54.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_55.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_56.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_57.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_58.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_59.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_6.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_60.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_61.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_62.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_63.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_64.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_65.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_66.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_67.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_68.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_69.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_7.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_70.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_71.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_72.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_73.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_74.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_75.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_76.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_77.npy",
+      "file_size_bytes": 30368
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_78.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_79.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_8.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_80.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_81.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_82.npy",
+      "file_size_bytes": 21296
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_83.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_84.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_85.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_86.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_87.npy",
+      "file_size_bytes": 29360
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_88.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_89.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_9.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_90.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_91.npy",
+      "file_size_bytes": 24320
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_92.npy",
+      "file_size_bytes": 26336
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_93.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_94.npy",
+      "file_size_bytes": 25328
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_95.npy",
+      "file_size_bytes": 23312
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_96.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_97.npy",
+      "file_size_bytes": 27344
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_98.npy",
+      "file_size_bytes": 28352
+    },
+    {
+      "file_name": "dataset3/dataset2/myr/myr_99.npy",
+      "file_size_bytes": 24320
+    }
+  ]
+}

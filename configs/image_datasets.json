@@ -1,0 +1,57 @@
+{
+  "description": "Image-only sources for unified_images.json. Send each Kaggle/HF link here before merging.",
+  "exclude_from_unified": ["task_mate_ksl_images"],
+  "exclude_reason": "Duplicate of kslc_images (~8928 ImageIDs).",
+  "datasets": [
+    {
+      "dataset_id": "kslc_images",
+      "enabled": true,
+      "name": "KSLC: Kenyan Sign Language Classification Dataset",
+      "source_url": "https://www.kaggle.com/datasets/yonaschanie/kslc-dataset",
+      "kaggle_slug": "yonaschanie/kslc-dataset",
+      "language_code": "ksl",
+      "label_files": ["Train.csv"],
+      "label_format": "kslc_long",
+      "label_columns": ["img_IDS", "Label"],
+      "num_images_approx": 8930,
+      "glosses_approx": ["Church", "Enough/Satisfied", "Friend", "Love", "Me", "Mosque", "Seat", "Temple", "You"],
+      "notes": "Train.csv is long format: img_IDS + Label. ~6249 train rows; Test.csv for holdout. Images under Images/."
+    },
+    {
+      "dataset_id": "task_mate_ksl_images",
+      "enabled": false,
+      "kaggle_slug": "ahmedmesslmani01/task-mate-kenyan-sign-language-classification",
+      "notes": "Same Zindi competition; Kaggle upload often lacks Train.csv."
+    },
+    {
+      "dataset_id": "gsl_images",
+      "enabled": true,
+      "name": "GSL_Dataset",
+      "source_url": "https://www.kaggle.com/datasets/uom190544e/gsl-dataset",
+      "kaggle_slug": "uom190544e/gsl-dataset",
+      "language_code": "gse",
+      "sample_unit": "frame",
+      "content_type": "sentence_frame_sequences",
+      "num_files_approx": 1040000,
+      "size_approx_gb": 42.76,
+      "domains": ["health1-5", "kep1-5", "police1-5", "supplementary"],
+      "path_pattern": "{domain}/{domain}_signer{N}_rep{R}_sentences/sentences{ID}/frame_{T}.jpg",
+      "notes": "~111 JPEG frames per sentences* folder. Continuous GSL (health/kep/police domains), not isolated-word images. level=sentence; signer/rep/domain from path. No Train.csv like KSLC. Kaggle inventory retry required."
+    },
+    {
+      "dataset_id": "nigerian_sign_to_speech",
+      "enabled": true,
+      "name": "Nigerian Sign Language — Sign-to-Speech (Lanfrica)",
+      "source_url": "https://huggingface.co/datasets/Lanfrica/sign-to-speech-for-sign-language-understanding-a-case-study-of-nigerian-sign-language",
+      "hf_repo_id": "Lanfrica/sign-to-speech-for-sign-language-understanding-a-case-study-of-nigerian-sign-language",
+      "language_code": "nsi",
+      "license": "CC BY-NC 4.0",
+      "gated": true,
+      "label_format": "pascal_voc_xml_and_yolo",
+      "label_files": ["label_map.pbtxt"],
+      "image_paths": ["train/*.jpg", "test/*.jpg"],
+      "num_images_approx": 4929,
+      "notes": "Gated HF dataset. train/ and test/ folders with paired .xml labels; dataset_YOLO/ for class ids. Run build with --refresh-hf. Labels need --fetch-hf-labels and huggingface-cli login."
+    }
+  ]
+}

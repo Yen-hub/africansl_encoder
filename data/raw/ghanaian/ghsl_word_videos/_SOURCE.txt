@@ -1,0 +1,14 @@
+GhSL Dataset (Ghanaian Sign Language) — Kaggle
+https://www.kaggle.com/datasets/jameszokah/ghsl-dataset
+License: MIT
+
+Structure: GSL_openpose_data/{GLOSS}/{GLOSS}.mp4 + OpenPose *_keypoints.json per sampled frame.
+
+Videos: data/manifests/unified_word_videos.json (language_code=gse, ghsl_word_videos)
+Landmarks: data/manifests/unified_landmarks.json (ghsl_openpose_keypoints)
+
+1) python scripts/fetch_ghsl_kaggle_inventory.py
+2) python scripts/build_unified_word_video_manifest.py --from-remote-manifest data/manifests/remote_word_videos.json
+3) python scripts/build_unified_landmark_manifest.py
+
+Not mixed with casl/ksl/sfs — filter batches by language_code=gse.

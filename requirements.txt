@@ -1,0 +1,9 @@
+tqdm
+pandas
+pyyaml
+numpy
+pillow
+opencv-python-headless
+huggingface_hub
+pypdf
+openpyxl

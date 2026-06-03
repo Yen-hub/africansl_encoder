@@ -1,0 +1,21 @@
+{
+  "description": "Wearable sensor / dataglove time-series sources. Not merged with unified_images.json or unified_word_videos.json.",
+  "datasets": [
+    {
+      "dataset_id": "asl_dataglove_du",
+      "enabled": true,
+      "name": "DU-ASL-DATA-GLOVE-DB (ASL Sensor Dataglove)",
+      "source_url": "https://figshare.com/articles/dataset/ASL-Sensor-Dataglove-Dataset_zip/20031017",
+      "doi": "10.6084/m9.figshare.20031017.v2",
+      "figshare_article_id": 20031017,
+      "figshare_file_id": 35776586,
+      "language_code": "asl",
+      "storage": "figshare",
+      "archive_name": "ASL-Sensor-Dataglove-Dataset.zip",
+      "num_samples_approx": 1000,
+      "num_glosses": 40,
+      "num_subjects": 25,
+      "notes": "25 subjects (001-025), 40 glosses per subject (26 letters + 14 words). One CSV per subject×gloss session (~10 trials, 100 Hz, 1.5s window). CC BY 4.0. Non-African ASL — separate language_id and manifest only."
+    }
+  ]
+}

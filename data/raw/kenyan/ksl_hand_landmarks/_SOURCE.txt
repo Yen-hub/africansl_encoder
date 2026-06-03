@@ -1,0 +1,11 @@
+KSL Hand Landmarks — Joan Maina / Kaggle
+https://www.kaggle.com/datasets/joanwachuka/ksl-hand-landmarks
+License: Apache-2.0
+
+1636 MediaPipe hand-landmark .npy files. Glosses include is, my, father, hello (see data_split and dataset3 layouts).
+
+Manifest: data/manifests/unified_landmarks.json (source_dataset=ksl_hand_landmarks)
+1) python scripts/fetch_ksl_hand_landmarks_inventory.py
+2) python scripts/build_unified_landmark_manifest.py
+
+Same language_code=ksl as ksl_videos but different modality — do not mix landmark batches with .mov video batches unless intentional.

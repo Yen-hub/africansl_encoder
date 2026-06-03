@@ -1,0 +1,2 @@
+# GitHub rejects files >100MB; unified_landmarks.json is ~159MB.
+data/manifests/unified_landmarks.json filter=lfs diff=lfs merge=lfs -text

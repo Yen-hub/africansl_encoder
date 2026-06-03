@@ -1,0 +1,20 @@
+{
+  "description": "Continuous sentence-level sign video sources for unified_sentence_videos.json",
+  "datasets": [
+    {
+      "dataset_id": "signtalk_ghana",
+      "enabled": true,
+      "name": "SignTalk-GH: Ghanaian Medical Sign Language",
+      "source_url": "https://www.kaggle.com/datasets/responsibleailab/signtalk-ghana",
+      "kaggle_slug": "responsibleailab/signtalk-ghana",
+      "language_code": "gse",
+      "storage": "kaggle",
+      "num_videos_approx": 9878,
+      "num_unique_sentences_approx": 4031,
+      "label_files": ["SignTalk-GH/Metadata.xlsx"],
+      "license": "CC BY 4.0",
+      "domain": "healthcare",
+      "notes": "Healthcare sentence videos. Filename {sentenceId}{variant}.mp4 (variants A–E are re-recordings, not words). Metadata.xlsx has English sentence text + category; no per-sign frame boundaries in the published xlsx."
+    }
+  ]
+}

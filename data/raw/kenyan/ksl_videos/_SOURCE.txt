@@ -1,0 +1,10 @@
+Kenyan Sign Language (KSL) Video Dataset — eKitabu / Kaggle
+https://www.kaggle.com/datasets/ekitabu/kenyan-sign-language-videos
+License: CC0-1.0
+
+2237 .mov files, 30 classes, splits_info.csv (1487 train / 300 val / 450 test).
+
+Manifest: data/manifests/unified_word_videos.json (language_code=ksl, source_dataset=ksl_videos)
+Build: python scripts/build_unified_word_video_manifest.py --from-remote-manifest data/manifests/remote_word_videos.json --fetch-ksl-splits-csv
+
+Not mixed with kslc_images (static) or other languages — use language_code=ksl and frozen splits from CSV.

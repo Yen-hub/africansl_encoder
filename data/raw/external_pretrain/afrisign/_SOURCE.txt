@@ -1,0 +1,5 @@
+dataset_id: afrisign
+language: Multiple African Sign Languages
+source_url: https://github.com/ShesterG/AfriSign/tree/main/Datasets
+
+Put the downloaded and extracted dataset files in this folder.

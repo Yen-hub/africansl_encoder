@@ -1,0 +1,62 @@
+{
+  "description": "Word-level isolated sign video sources for unified_word_videos.json",
+  "datasets": [
+    {
+      "dataset_id": "casl_w60",
+      "enabled": true,
+      "name": "CASL-W60",
+      "source_url": "https://www.kaggle.com/datasets/mwakalucky/casl-w60",
+      "kaggle_slug": "mwakalucky/casl-w60",
+      "language_code": "casl",
+      "storage": "kaggle",
+      "num_videos_approx": 5889,
+      "label_files": ["CASL SIGNS WORDS.pdf"],
+      "num_glosses": 60,
+      "notes": "60 words, 5889 clips, 19 signers. CASL SIGNS WORDS.pdf maps G001->gloss. Files: CASL/train|test/G001S01T01.mp4. Use --fetch-casl-gloss-pdf. C-UDA license."
+    },
+    {
+      "dataset_id": "ksl_videos",
+      "enabled": true,
+      "name": "eKitabu Kenyan Sign Language Videos",
+      "source_url": "https://www.kaggle.com/datasets/ekitabu/kenyan-sign-language-videos",
+      "kaggle_slug": "ekitabu/kenyan-sign-language-videos",
+      "language_code": "ksl",
+      "storage": "kaggle",
+      "num_videos_approx": 2237,
+      "num_classes": 30,
+      "license": "CC0-1.0",
+      "label_files": ["splits_info.csv"],
+      "splits": {"train": 1487, "val": 300, "test": 450},
+      "notes": "30 gloss folders + Signer_XX_N.mov. Official train/val/test in splits_info.csv (--fetch-ksl-splits-csv)."
+    },
+    {
+      "dataset_id": "sasl_place_names",
+      "enabled": true,
+      "name": "SASL Place-Name Signs",
+      "source_url": "https://ufs.figshare.com/articles/dataset/SASL_Place-Name_Signs_Research_Data_Collection/29376494",
+      "doi": "10.38140/ufs.29376494",
+      "figshare_article_id": 29376494,
+      "language_code": "sfs",
+      "storage": "figshare",
+      "num_files": 281,
+      "num_videos_on_figshare": 280,
+      "num_unique_videos": 272,
+      "label_files": ["SASL Place-Name Signs - Research Data Collection.xlsx"],
+      "notes": "280 mp4 + 1 xlsx. UFS Figshare ndownloader URLs. Gloss from filename; geographic/source fields from xlsx (--fetch-sasl-place-xlsx). CC BY-NC-SA 4.0. Not an official terminology list per authors."
+    },
+    {
+      "dataset_id": "ghsl_word_videos",
+      "enabled": true,
+      "name": "GhSL Dataset (word videos + OpenPose)",
+      "source_url": "https://www.kaggle.com/datasets/jameszokah/ghsl-dataset",
+      "kaggle_slug": "jameszokah/ghsl-dataset",
+      "language_code": "gse",
+      "storage": "kaggle",
+      "path_prefix": "GSL_openpose_data/",
+      "inventory_file": "data/manifests/inventory_ghsl_kaggle.json",
+      "num_gloss_folders_approx": 1198,
+      "license": "MIT",
+      "notes": "One primary .mp4 per gloss folder (e.g. GSL_openpose_data/TOOTH_BRUSH/TOOTH_BRUSH.mp4). OpenPose JSON in unified_landmarks.json. Run fetch_ghsl_kaggle_inventory.py first."
+    }
+  ]
+}

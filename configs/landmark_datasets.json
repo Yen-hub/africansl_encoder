@@ -1,0 +1,31 @@
+{
+  "description": "OpenPose / skeleton landmark sources. Separate from unified_word_videos.json and unified_images.json.",
+  "datasets": [
+    {
+      "dataset_id": "ghsl_openpose_keypoints",
+      "enabled": true,
+      "name": "GhSL OpenPose Keypoints (GhSL dataset)",
+      "source_url": "https://www.kaggle.com/datasets/jameszokah/ghsl-dataset",
+      "kaggle_slug": "jameszokah/ghsl-dataset",
+      "language_code": "gse",
+      "storage": "kaggle",
+      "path_prefix": "GSL_openpose_data/",
+      "inventory_file": "data/manifests/inventory_ghsl_kaggle.json",
+      "notes": "Per-frame OpenPose JSON under gloss folders. Pair with ghsl_word_videos (.mp4) via gloss_folder. MIT license."
+    },
+    {
+      "dataset_id": "ksl_hand_landmarks",
+      "enabled": true,
+      "name": "KSL Hand Landmarks (MediaPipe .npy)",
+      "source_url": "https://www.kaggle.com/datasets/joanwachuka/ksl-hand-landmarks",
+      "kaggle_slug": "joanwachuka/ksl-hand-landmarks",
+      "language_code": "ksl",
+      "storage": "kaggle",
+      "inventory_file": "data/manifests/inventory_ksl_hand_landmarks.json",
+      "num_npy_approx": 1636,
+      "glosses_approx": ["is", "my", "father", "hello"],
+      "license": "Apache-2.0",
+      "notes": "MediaPipe hand landmarks per frame. Layouts: data_split/.../train|test|val + dataset3/dataset2. Not ksl_videos (.mov) — same language_code, separate manifest."
+    }
+  ]
+}

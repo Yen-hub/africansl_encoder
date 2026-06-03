@@ -1,0 +1,9 @@
+DU-ASL-DATA-GLOVE-DB (ASL Sensor Dataglove Dataset)
+https://figshare.com/articles/dataset/ASL-Sensor-Dataglove-Dataset_zip/20031017
+DOI: 10.6084/m9.figshare.20031017.v2
+License: CC BY 4.0
+
+Remote manifest: data/manifests/unified_sensor_timeseries.json
+Build: python scripts/build_unified_sensor_manifest.py
+
+Not merged with African SL image/video manifests.

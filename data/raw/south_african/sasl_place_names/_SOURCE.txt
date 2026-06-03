@@ -1,0 +1,12 @@
+SASL Place-Name Signs – Research Data Collection (UFS Figshare)
+https://ufs.figshare.com/articles/dataset/SASL_Place-Name_Signs_Research_Data_Collection/29376494
+DOI: 10.38140/ufs.29376494
+License: CC BY-NC-SA 4.0
+
+280 mp4 on Figshare (272 unique filenames; 8 duplicate uploads deduped in manifest).
+Metadata: SASL Place-Name Signs - Research Data Collection.xlsx
+
+Manifest: data/manifests/unified_word_videos.json (language_code=sfs, task=place_name_recognition)
+Build: python scripts/build_unified_word_video_manifest.py --from-remote-manifest data/manifests/remote_word_videos.json --fetch-sasl-place-xlsx
+
+Not mixed with casl/ksl/gse — filter training batches by language_code=sfs.

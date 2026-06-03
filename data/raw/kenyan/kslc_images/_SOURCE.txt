@@ -1,0 +1,5 @@
+dataset_id: kslc_images
+language: Kenyan Sign Language
+source_url: https://www.kaggle.com/datasets/yonaschanie/kslc-dataset
+
+Put the downloaded and extracted dataset files in this folder.

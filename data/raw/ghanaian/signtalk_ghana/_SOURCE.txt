@@ -1,0 +1,11 @@
+dataset_id: signtalk_ghana
+language: Ghanaian Sign Language
+language_code: gse
+source_url: https://www.kaggle.com/datasets/responsibleailab/signtalk-ghana
+
+Manifest: data/manifests/unified_sentence_videos.json (level=sentence, source_dataset=signtalk_ghana)
+Build: python scripts/build_unified_sentence_video_manifest.py
+Docs: docs/SENTENCE_VIDEO_PIPELINE_WRITEUP.md
+
+Optional local download:
+  kaggle datasets download -d responsibleailab/signtalk-ghana -p data/raw/ghanaian/signtalk_ghana --unzip

@@ -1,0 +1,12 @@
+{
+  "languages": [
+    {"language_code": "ksl", "language_id": 0, "name": "Kenyan Sign Language"},
+    {"language_code": "casl", "language_id": 1, "name": "Central African Sign Language"},
+    {"language_code": "gse", "language_id": 2, "name": "Ghanaian Sign Language"},
+    {"language_code": "sfs", "language_id": 3, "name": "South African Sign Language"},
+    {"language_code": "nsi", "language_id": 4, "name": "Nigerian Sign Language"},
+    {"language_code": "multi", "language_id": 5, "name": "Multiple African Sign Languages"},
+    {"language_code": "asl", "language_id": 6, "name": "American Sign Language", "scope": "non_african_auxiliary"}
+  ],
+  "note": "language_id is the model conditioning index. Sign class IDs are separate and per-language (see data/vocabs/). asl is sensor-only (dataglove) and must not be mixed with African SL video/image training batches."
+}
